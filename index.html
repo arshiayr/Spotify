@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify - Web Player: Music for everyone</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="app.js"></script>
+</head>
+
+<body>
+    <audio id="Radio_Edit" src="./playing/Radio_Edit.mp3"></audio>
+    <audio id="Nur-Mailbox" src="./playing/Nur Mailbox.mp3"></audio>
+    <audio id="BLN" src="./playing/BLN.mp3"></audio>
+    <audio id="Tití-Me-Preguntó" src="./playing/Tití Me Preguntó.mp3"></audio>
+    <audio id="Wackelkontakt" src="./playing/Wackelkontakt.mp3"></audio>
+
+    <header>
+        <img title="Spotify" id="spotify-logo" src="logo/Spotify.png" alt="Spotify">
+        <a href="">
+            <div class="div-home">
+                <img title="Home" id="home" src="./logo/home logo 3.png" alt="Home">
+            </div>
+        </a>
+        <input class="input-search" id="input-search" type="text" placeholder="What do you want to play?">
+        <div class="head-text">
+            <label for="text"><b>Premium</b></label>
+            <a style="text-decoration: none;" href="support.html"><label for="text"><b>Support</b></label></a>
+            <label for="text"><b>Download</b></label>
+            <label id="beetwen">|</label>
+            <div class="head-text2">
+                <img id="install-logo" src="./logo/install 2.png" alt="install">
+                <label style="margin-left: 0%;" for="text"><b>Install App</b></label>
+            </div>
+            <a style="text-decoration: none;" href="signup.html"><label style="margin-left: 10px;" for="text"><b>Sign
+                        up</b></label></a>
+            <a href="login.html"><button class="login-btn" type="button"><b>Log in</b></button></a>
+        </div>
+    </header>
+    <section class="main">
+        <div class="first-div">
+            <div class="head-div">
+                <h4 class="titr"><b>Your Library</b></h4>
+                <div class="creat-div" id="creat-div" title="Creat a playlist,folder,or Jam">
+                    <img id="plus-icon" src="./logo/plus.png" alt="Creat">
+                    <h4 class="titr"><b>Creat</b></h4>
+                </div>
+            </div>
+            <div class="child-div">
+                <h4 class="titr">Creat your first playlist</h4>
+                <h5 class="titr">It's easy, We'll help you</h5>
+                <button class="creat-btn" type="button">Creat playlist</button>
+            </div>
+            <div class="child-div child2">
+                <h4 class="titr">Let's find some podcasts to follow</h4>
+                <h5 class="titr">We'll keep you updaeted on new episodes</h5>
+                <button class="creat-btn" type="button">Browese podcasts</button>
+            </div>
+            <footer class="first-footer">
+                <div class="foot-label">
+                    <label class="foot-label" for="text">Legal</label>
+                    <label class="foot-label" for="text">Safety & Privacty Center</label>
+                    <label class="foot-label" for="text">Privacty Policy</label>
+                </div>
+                <div class="foot-label">
+                    <label class="foot-label" for="text">Cookie Settings</label>
+                    <label class="foot-label" for="text">About Ads</label>
+                    <label class="foot-label" for="text">Accessibility</label>
+                </div>
+                <div class="cookie-label">
+                    <label class="foot-label-cookie" for="text">Cookies</label>
+                </div>
+                <div class="english-btn">
+                    <img id="internet-icon" src="./logo/internet 2.png" alt="Creat">
+                    <h5 class="titr"><b>English</b></h5>
+                </div>
+            </footer>
+        </div>
+    </section>
+    <section class="main2">
+        <div class="second-div">
+            <div class="div-titr">
+                <h3 class="titr bold"><b>Trending songs</b></h3>
+                <label class="showall" for="text"><b>Show all</b></label>
+            </div>
+            <div id="music-div1">
+                <div class="picture">
+                    <img class="music" src="music/Rakete - Party Edit.jpg" alt="Rakete - Party Edit">
+                </div>
+                <h5 class="titr name-music" title="Rakete - Party Edit">Rakete - Party Edit</h5>
+                <label class="artist-name" for="text" title="mätropolis, Dj Aaron">mätropolis</label>
+                <label class="artist-name" for="text">,</label>
+                <label class="artist-name" for="text" title="mätropolis, Dj Aaron">Dj Aaron</label>
+                <div id="play1">
+                    <img id="play-logo1" src="./logo/play.png" alt="play">
+                </div>
+            </div>
+            <div id="music-div2">
+                <div class="picture">
+                    <img class="music" src="music/Nur Milbox.jpg" alt="Nur Milbox">
+                </div>
+                <h5 class="titr name-music" title="Nur Milbox">Nur Milbox</h5>
+                <label class="artist-name E" for="text"><b>E</b></label>
+                <label class="artist-name" for="text" title="MERO, Aymen">MERO</label>
+                <label class="artist-name" for="text">,</label>
+                <label class="artist-name" for="text" title="MERO, Aymen">Aymen</label>
+                <div id="play2">
+                    <img id="play-logo2" src="./logo/play.png" alt="play">
+                </div>
+            </div>
+            <div id="music-div3">
+                <div class="picture">
+                    <img class="music" src="music/BLN.jpg" alt="BLN">
+                </div>
+                <h5 class="titr name-music" title="BLN">BLN</h5>
+                <label class="artist-name E" for="text"><b>E</b></label>
+                <label class="artist-name" for="text" title="AK AUSSERKONTROLLE">AK AUSSERKO</label>
+                <label class="dotted" for="text">,...</label>
+                <div id="play3">
+                    <img id="play-logo3" src="./logo/play.png" alt="play">
+                </div>
+            </div>
+            <div id="music-div4">
+                <div class="picture">
+                    <img class="music" src="music/Tití Me Preguntó.jpg" alt="Tití Me Preguntó">
+                </div>
+                <h5 class="titr name-music" title="Tití Me Preguntó">Tití Me Preguntó</h5>
+                <label class="artist-name E" for="text"><b>E</b></label>
+                <label class="artist-name" for="text" title="Bad Bunny">Bad Bunny</label>
+                <div id="play4">
+                    <img id="play-logo4" src="./logo/play.png" alt="play">
+                </div>
+            </div>
+            <div id="music-div5">
+                <div class="picture">
+                    <img class="music" src="music/Wackelkontakt.jpg" alt="Wackelkontakt">
+                </div>
+                <h5 class="titr name-music" title="Wackelkontakt">Wackelkontakt</h5>
+                <label class="artist-name" for="text" title="Oimara">Oimara</label>
+                <div id="play5">
+                    <img id="play-logo5" src="./logo/play.png" alt="play">
+                </div>
+            </div>
+            <div class="second-div">
+                <div class="div-titr">
+                    <h3 class="titr bold left4"><b>Popular artist</b></h3>
+                    <label class="showall" for="text"><b>Show all</b></label>
+                </div>
+                <div class="music-div">
+                    <div class="picture">
+                        <img class="artist" src="artist/David Guetta.webp" alt="David Guetta">
+                    </div>
+                    <h5 class="titr name-artist" title="David Guetta">David Guetta</h5>
+                    <label class="artist-name2" for="text">Artist</label>
+                </div>
+                <div class="music-div">
+                    <div class="picture">
+                        <img class="artist" src="artist/Lady Gaga.jpg" alt="Lady Gaga">
+                    </div>
+                    <h5 class="titr name-artist" title="Lady Gaga">Lady Gaga</h5>
+                    <label class="artist-name" for="text">Artist</label>
+                </div>
+                <div class="music-div">
+                    <div class="picture">
+                        <img class="artist" src="artist/Rihanna.jpg" alt="Rihanna">
+                    </div>
+                    <h5 class="titr name-artist" title="Rihanna">Rihanna</h5>
+                    <label class="artist-name" for="text">Artist</label>
+                </div>
+                <div class="music-div">
+                    <div class="picture">
+                        <img class="artist" src="artist/Ed Sheeran.jpg" alt="Ed Sheeran">
+                    </div>
+                    <h5 class="titr name-artist" title="Ed Sheeran">Ed Sheeran</h5>
+                    <label class="artist-name" for="text">Artist</label>
+                </div>
+                <div class="music-div">
+                    <div class="picture">
+                        <img class="artist" src="artist/Eminem.jpg" alt="Eminem">
+                    </div>
+                    <h5 class="titr name-artist" title="Eminem">Eminem</h5>
+                    <label class="artist-name" for="text">Artist</label>
+                </div>
+            </div>
+            <div class="second-div">
+                <div class="div-titr">
+                    <h3 class="titr bold left2"><b>Popular albums and singles</b></h3>
+                    <label class="showall" for="text"><b>Show all</b></label>
+                </div>
+                <div class="music-div">
+                    <div class="picture">
+                        <img class="album" src="album/HIT ME HARD AND SOFT.jpg" alt="HIT ME HARD AND SOFT">
+                    </div>
+                    <h5 class="titr name-artist" title="HIT ME HARD AND SOFT">HIT ME HARD ...</h5>
+                    <label class="artist-name" for="text">Billie Eilish</label>
+                </div>
+                <div class="music-div">
+                    <div class="picture">
+                        <img class="album" src="album/LID.jpg" alt="LID">
+                    </div>
+                    <h5 class="titr name-artist" title="LID">LID</h5>
+                    <label class="artist-name" for="text">LACAZETTE</label>
+                </div>
+                <div class="music-div">
+                    <div class="picture">
+                        <img class="album" src="album/In Liebe.jpg" alt="In Liebe">
+                    </div>
+                    <h5 class="titr name-artist" title="In Liebe">In Liebe</h5>
+                    <label class="artist-name" for="text">LACAZETTE</label>
+                </div>
+                <div class="music-div">
+                    <div class="picture">
+                        <img class="album" src="album/Glas.jpg" alt="Glas">
+                    </div>
+                    <h5 class="titr name-artist" title="Glas">Glas</h5>
+                    <label class="artist-name" for="text">Nina Chuba</label>
+                </div>
+                <div class="music-div">
+                    <div class="picture">
+                        <img class="album" src="album/dafür bin ich frei.jpg" alt="dafür bin ich frei">
+                    </div>
+                    <h5 class="titr name-artist" title="dafür bin ich frei">dafür bin ich frei</h5>
+                    <label class="artist-name" for="text">Zartmann</label>
+                </div>
+                <div class="second-div">
+                    <div class="div-titr">
+                        <h3 class="titr bold"><b>Popular radio</b></h3>
+                        <label class="showall" for="text"><b>Show all</b></label>
+                    </div>
+                    <div class="music-div">
+                        <div class="picture">
+                            <img class="radio" src="radio/Linkin Park Radio.jpg" alt="HIT ME HARD AND SOFT">
+                            <label class="radio-name top" for="text" title="Linkin Park Radio">With Limp Bizkit,
+                                Jay-Z</label>
+                            <label class="radio-name" for="text" title="Linkin Park Radio">Slipknot and more</label>
+                        </div>
+                    </div>
+                    <div class="music-div">
+                        <div class="picture">
+                            <img class="radio" src="radio/Zartmann Radio.jpg" alt="Zartmann Radio">
+                            <label class="radio-name top" for="text" title="Zartmann Radio">With Kasi, Provinz,</label>
+                            <label class="radio-name" for="text" title="Zartmann Radio">Aaron and more</label>
+                        </div>
+                    </div>
+                    <div class="music-div">
+                        <div class="picture">
+                            <img class="radio" src="radio/Provinz Radio.jpg" alt="Provinz Radio">
+                            <label class="radio-name top" for="text" title="Provinz Radio">With Berqi, Mayberg,</label>
+                            <label class="radio-name" for="text" title="Provinz Radio">TJRAK and more</label>
+                        </div>
+                    </div>
+                    <div class="music-div">
+                        <div class="picture">
+                            <img class="radio" src="radio/Montez Radio.jpg" alt="Montez Radio">
+                            <label class="radio-name top" for="text" title="Montez Radio">With Gregor Hägele,</label>
+                            <label class="radio-name" for="text" title="Montez Radio">Olson,NESS and more</label>
+                        </div>
+                    </div>
+                    <div class="music-div">
+                        <div class="picture">
+                            <img class="radio" src="radio/Nina Chuba Radio.jpg" alt="Nina Chuba Radio">
+                            <label class="radio-name top" for="text" title="Nina Chuba Radio">With Zartmann,
+                                Provinz,</label>
+                            <label class="radio-name" for="text" title="Nina Chuba Radio">Paula,Hartmann and...</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="second-div">
+                    <div class="div-titr">
+                        <h3 class="titr bold left3"><b>Featured Charts</b></h3>
+                        <label class="showall" for="text"><b>Show all</b></label>
+                    </div>
+                    <div class="music-div">
+                        <div class="picture">
+                            <img class="radio" src="featured/Top Songs Global.jpg" alt="Top Songs Global">
+                            <label class="radio-name top" for="text" title="Top Songs - Global">Your weekly update
+                                of</label>
+                            <label class="radio-name" for="text" title="Linkin Park Radio">the most played
+                                tracks...</label>
+                        </div>
+                    </div>
+                    <div class="music-div">
+                        <div class="picture">
+                            <img class="radio" src="featured/Top Songs Germany.png" alt="Top Songs Germany">
+                            <label class="radio-name top" for="text" title="Top Songs - Germany">Your weekly update
+                                of</label>
+                            <label class="radio-name" for="text" title="Top Songs - Germany">the most played
+                                tracks...</label>
+                        </div>
+                    </div>
+                    <div class="music-div">
+                        <div class="picture">
+                            <img class="radio" src="featured/Top 50 Globals.jpg" alt="Top 50 Globals">
+                            <label class="radio-name top" for="text" title="Top 50 - Global">Your weekly update
+                                of</label>
+                            <label class="radio-name" for="text" title="Top 50 - Global">the most played
+                                tracks...</label>
+                        </div>
+                    </div>
+                    <div class="music-div">
+                        <div class="picture">
+                            <img class="radio" src="featured/Top 50 Germany.jpg" alt="Top 50 Germany">
+                            <label class="radio-name top" for="text" title="Top 50 - Germany">Your weekly update
+                                of</label>
+                            <label class="radio-name" for="text" title="Top 50 - Germany">the most played
+                                tracks...</label>
+                        </div>
+                    </div>
+                    <div class="music-div">
+                        <div class="picture">
+                            <img class="radio" src="featured/Viral 50 Global.jpg" alt="Viral 50 Global">
+                            <label class="radio-name top" for="text" title="Viral 50 - Global">Your weekly update
+                                of</label>
+                            <label class="radio-name" for="text" title="Viral 50 - Global">the most played
+                                tracks...</label>
+                        </div>
+                    </div>
+                    <footer class="finalFoot">
+                        <div class="record">
+                            <label class="finalFoot-titr" for="text"><b>Company</b></label>
+                            <label class="foot-label block first" for="text">Impressum /</label>
+                            <label class="foot-label block" for="text">Transparenzinformation</label>
+                            <label class="foot-label block" for="text">About</label>
+                            <label class="foot-label block" for="text">Jobs</label>
+                            <label class="foot-label block" for="text">For the Record</label>
+                        </div>
+                        <div class="record">
+                            <label class="finalFoot-titr" for="text"><b>Communities</b></label>
+                            <label class="foot-label block first" for="text">For Artists</label>
+                            <label class="foot-label block" for="text">Developers</label>
+                            <label class="foot-label block" for="text">Advertising</label>
+                            <label class="foot-label block" for="text">Investors</label>
+                            <label class="foot-label block" for="text">Vendors</label>
+                        </div>
+                        <div class="record">
+                            <label class="finalFoot-titr" for="text"><b>Useful Links</b></label>
+                            <label class="foot-label block first" for="text">Support</label>
+                            <label class="foot-label block" for="text">Free Mobile App</label>
+                            <label class="foot-label block" for="text">Verträge hier kündigen</label>
+                            <label class="foot-label block" for="text">Popular by Country</label>
+                            <label class="foot-label block" for="text">Import your music</label>
+                        </div>
+                        <div class="record">
+                            <label class="finalFoot-titr" for="text"><b>Spotify Plans</b></label>
+                            <label class="foot-label block first" for="text">Premium Individul</label>
+                            <label class="foot-label block" for="text">Premium Duo</label>
+                            <label class="foot-label block" for="text">Premium Family</label>
+                            <label class="foot-label block" for="text">Premium Student</label>
+                            <label class="foot-label block" for="text">Spotify Free</label>
+                        </div>
+                        <div class="record">
+                            <div class="media mrg-lft">
+                                <img class="foot-logo" src="./logo/instagram 2.png" alt="instagram" title="instagram">
+                            </div>
+                            <div class="media">
+                                <img class="foot-logo" src="./logo/Twitter 2.png" alt="Twitter" title="Twitter">
+                            </div>
+                            <div class="media">
+                                <img class="foot-logo" src="./logo/Facebook.png" alt="Facebook" title="Facebook">
+                            </div>
+                        </div>
+                    </footer>
+                    <p class="copy">&copy; 2026 Spotify AB</p>
+                </div>
+    </section>
+</body>
+
+</html>
